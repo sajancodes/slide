@@ -1,0 +1,6 @@
+{
+  "name": "Ozone (O3) — 3D Chemistry Presentation",
+  "description": "Offline-ready interactive 3D classroom presentation covering the chemistry, structure, tests, uses, depletion, and protection of ozone (Unit 9.3), with optional Google Slides export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
